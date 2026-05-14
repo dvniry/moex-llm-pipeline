@@ -1,0 +1,281 @@
+{
+  "meta": {
+    "pipeline": "RSS -> OpenRouter -> Nemotron 3 Super",
+    "model": "nvidia/nemotron-3-super-120b-a12b:free",
+    "sources": [
+      "https://rssexport.rbc.ru/rbcnews/news/30/full.rss",
+      "https://www.kommersant.ru/RSS/news.xml",
+      "https://rosinvest.com/rosinvest_com.rss",
+      "https://tass.ru/rss/v2.xml"
+    ],
+    "generated_at": "2026-05-14T11:16:25Z",
+    "tickers": [
+      "SBER",
+      "GAZP",
+      "LKOH",
+      "YNDX",
+      "GMKN"
+    ],
+    "total": 5,
+    "ok": 5,
+    "errors": 0
+  },
+  "results": [
+    {
+      "ticker": "SBER",
+      "fetched_news": [
+        {
+          "title": "Спор о взыскании со Сбербанка 1,4 млрд руб. за бренд PayQR добрался до Верховного суда",
+          "body": "Компания ФИТ обжаловала в Верховном суде (ВС) РФ отказ взыскать компенсацию со Сбербанка (MOEX: SBER) из-за нарушения прав на товарный знак PayQR. Спор тянется с 2016 года, когда ФИТ зарегистрировала права на название платежного сервиса PayQR как товарные знаки.",
+          "date": "Wed, 13 May 2026",
+          "link": "https://www.kommersant.ru/doc/8655127",
+          "id": "1"
+        },
+        {
+          "title": "«Сбер» нарастил чистую прибыль на 21% за четыре месяца",
+          "body": "За первые четыре месяца 2026 года чистая прибыль «Сбера» увеличилась на 21,3% год к году, до 657,8 млрд руб. Это следует из отчетности банка по РСБУ.",
+          "date": "Wed, 13 May 2026",
+          "link": "https://www.kommersant.ru/doc/8654519",
+          "id": "2"
+        }
+      ],
+      "analysis": {
+        "ticker": "SBER",
+        "company_name": "Сбербанк",
+        "news_count": 2,
+        "summaries": [
+          {
+            "headline": "Спор о взыскании со Сбербанка 1,4 млрд руб. за бренд PayQR добрался до Верховного суда",
+            "summary": "Компания ФИТ обжаловала в Верховном суде РФ отказ взыскать компенсацию со Сбербанка из-за нарушения прав на товарный знак PayQR; спор продолжается с 2016 года.",
+            "sentiment": "negative",
+            "date": "Wed, 13 May 2026"
+          },
+          {
+            "headline": "«Сбер» нарастил чистую прибыль на 21% за четыре месяца",
+            "summary": "За первые четыре месяца 2026 года чистая прибыль Сбербанка выросла на 21,3% год к году, до 657,8 млрд руб. согласно отчетности по РСБУ.",
+            "sentiment": "positive",
+            "date": "Wed, 13 May 2026"
+          }
+        ],
+        "overall_sentiment": "neutral",
+        "key_themes": [
+          "Legal dispute over PayQR trademark",
+          "Profit growth",
+          "Financial performance",
+          "Regulatory risk"
+        ],
+        "market_outlook": {
+          "direction": "up",
+          "confidence": "medium",
+          "expected_change_pct": null,
+          "reasoning": "Strong profit growth provides upside potential, while the ongoing PayQR lawsuit creates uncertainty that may limit gains.",
+          "risks": [
+            "Adverse ruling in PayQR trademark case",
+            "Potential financial liability from compensation"
+          ]
+        },
+        "recommendation": "hold",
+        "recommendation_reason": "Profit growth supports a positive outlook, but the legal overhang from the PayQR dispute warrants a cautious stance."
+      },
+      "status": "ok",
+      "processed_at": "2026-05-14T11:07:47Z"
+    },
+    {
+      "ticker": "GAZP",
+      "fetched_news": [
+        {
+          "id": "fallback",
+          "title": "No recent news for GAZP",
+          "body": "Analyze GAZP based on general knowledge about the company.",
+          "date": "2026-05-14",
+          "link": ""
+        }
+      ],
+      "analysis": {
+        "ticker": "GAZP",
+        "company_name": "Gazprom PJSC",
+        "news_count": 1,
+        "summaries": [
+          {
+            "headline": "No recent news for GAZP",
+            "summary": "No recent news available for Gazprom as of the date.",
+            "sentiment": "neutral",
+            "date": "2026-05-14"
+          }
+        ],
+        "overall_sentiment": "neutral",
+        "key_themes": [
+          "natural gas production",
+          "European energy markets",
+          "sanctions impact",
+          "dividend policy",
+          "infrastructure investments"
+        ],
+        "market_outlook": {
+          "direction": "sideways",
+          "confidence": "low",
+          "expected_change_pct": null,
+          "reasoning": "Gazprom's outlook is constrained by geopolitical tensions, Western sanctions limiting access to technology and financing, and fluctuating European demand for Russian gas. While the company retains significant domestic market share and government support, export volumes face uncertainty, leading to a likely sideways price movement in the near term.",
+          "risks": [
+            "Further sanctions or export restrictions",
+            "Decline in European gas demand due to diversification and renewable energy shift",
+            "Domestic regulatory changes affecting pricing",
+            "Currency volatility impacting ruble-denominated earnings"
+          ]
+        },
+        "recommendation": "watch",
+        "recommendation_reason": "Absence of recent news and mixed fundamental factors suggest a cautious stance; monitoring for developments in sanctions, export contracts, and domestic policy is advised before taking a position."
+      },
+      "status": "ok",
+      "processed_at": "2026-05-14T11:09:29Z"
+    },
+    {
+      "ticker": "LKOH",
+      "fetched_news": [
+        {
+          "title": "У бывшего НПЗ ЛУКОЙЛа на Сицилии появится новый владелец",
+          "body": "Крупнейший нефтеперерабатывающий завод Италии ISAB может перейти под контроль итальянской Ludoil, сделку еще должны согласовать власти. В 2008-2023 годах НПЗ принадлежал ЛУКОЙЛу",
+          "date": "Thu, 14 May 2026",
+          "link": "https://www.rbc.ru/business/14/05/2026/6a0582759a79476bc09aad3c",
+          "id": "1"
+        },
+        {
+          "title": "Лавров заявил о попытке США убрать ЛУКОЙЛ и «Роснефть» из международного бизнеса",
+          "body": "США целенаправленно пытаются вытеснить российские компании, в первую очередь ЛУКОЙЛ (MOEX: LKOH) и «Роснефть» (MOEX: ROSN), с международных рынков, заявил глава МИД России Сергей Лавров. По его словам, речь идет в том числе о регионах Африки и Балканского полуострова.",
+          "date": "Wed, 13 May 2026",
+          "link": "https://www.kommersant.ru/doc/8654421",
+          "id": "2"
+        }
+      ],
+      "analysis": {
+        "ticker": "LKOH",
+        "company_name": "ЛУКОЙЛ",
+        "news_count": 2,
+        "summaries": [
+          {
+            "headline": "У бывшего НПЗ ЛУКОЙЛа на Сицилии появится новый владелец",
+            "summary": "Крупнейший нефтеперерабатывающий завод Италии ISAB может перейти под контроль итальянской Ludoil, сделку еще должны согласовать власти. В 2008-2023 годах НПЗ принадлежал ЛУКОЙЛу.",
+            "sentiment": "negative",
+            "date": "Thu, 14 May 2026"
+          },
+          {
+            "headline": "Лавров заявил о попытке США убрать ЛУКОЙЛ и «Роснефть» из международного бизнеса",
+            "summary": "США целенаправленно пытаются вытеснить российские компании, в первую очередь ЛУКОЙЛ (MOEX: LKOH) и «Роснефть» (MOEX: ROSN), с международных рынков, заявил глава МИД России Сергей Лавров. По его словам, речь идет в том числе о регионах Африки и Балканского полуострова.",
+            "sentiment": "negative",
+            "date": "Wed, 13 May 2026"
+          }
+        ],
+        "overall_sentiment": "negative",
+        "key_themes": [
+          {
+            "asset divestment of Sicilian refinery,": ""
+          },
+          {
+            "geopolitical pressure from US sanctions,": ""
+          },
+          {
+            "international market exposure risk": ""
+          }
+        ],
+        "market_outlook": {
+          "direction": "down",
+          "confidence": "medium",
+          "expected_change_pct": -1.5,
+          "reasoning": "Loss of a profitable overseas refinery and heightened US sanctions pressure threaten revenue and earnings outlook.",
+          "risks": [
+            "Further asset disposals under sanctions",
+            "Escalation of Western restrictions on Russian oil and gas",
+            "Currency volatility impacting foreign earnings"
+          ]
+        },
+        "recommendation": "sell",
+        "recommendation_reason": "Negative sentiment driven by asset divestment and geopolitical headwinds suggests downside risk to the stock."
+      },
+      "status": "ok",
+      "processed_at": "2026-05-14T11:11:52Z"
+    },
+    {
+      "ticker": "YNDX",
+      "fetched_news": [
+        {
+          "id": "fallback",
+          "title": "No recent news for YNDX",
+          "body": "Analyze YNDX based on general knowledge about the company.",
+          "date": "2026-05-14",
+          "link": ""
+        }
+      ],
+      "analysis": {
+        "ticker": ":YNDX",
+        "company_name": "Yandex N.V.",
+        "news_count": 0,
+        "summaries": [],
+        "overall_sentiment": "neutral",
+        "key_themes": [],
+        "market_outlook": {
+          "direction": "sideways",
+          "confidence": "low",
+          "expected_change_pct": null,
+          "reasoning": "Yandex faces ongoing geopolitical pressures, sanctions, and domestic competition, limiting clear growth catalysts; however, its core search and advertising business remains resilient, suggesting limited near-term price movement.",
+          "risks": [
+            "escalation of sanctions",
+            "currency volatility",
+            "regulatory changes in Russia"
+          ]
+        },
+        "recommendation": "watch",
+        "recommendation_reason": "Absence of recent news and mixed fundamentals suggest monitoring for developments before taking a position."
+      },
+      "status": "ok",
+      "processed_at": "2026-05-14T11:14:26Z"
+    },
+    {
+      "ticker": "GMKN",
+      "fetched_news": [
+        {
+          "id": "fallback",
+          "title": "No recent news for GMKN",
+          "body": "Analyze GMKN based on general knowledge about the company.",
+          "date": "2026-05-14",
+          "link": ""
+        }
+      ],
+      "analysis": {
+        "ticker": "GMKN",
+        "company_name": "MMC Norilsk Nickel PJSC",
+        "news_count": 1,
+        "summaries": [
+          {
+            "headline": "No recent news for GMKN",
+            "summary": "No recent news available for GMKN as of 2026-05-14.",
+            "sentiment": "neutral",
+            "date": "2026-05-14"
+          }
+        ],
+        "overall_sentiment": "neutral",
+        "key_themes": [
+          "nickel and palladium production",
+          "commodity price exposure",
+          "dividend policy",
+          "ESG initiatives"
+        ],
+        "market_outlook": {
+          "direction": "sideways",
+          "confidence": "medium",
+          "expected_change_pct": null,
+          "reasoning": "In the absence of specific news, the outlook is driven by stable commodity price trends and the company's steady production profile. No strong catalysts are evident to push the stock significantly up or down in the near term.",
+          "risks": [
+            "volatility in nickel and palladium prices",
+            "geopolitical sanctions affecting Russian exporters",
+            "environmental regulatory pressures",
+            "currency fluctuations"
+          ]
+        },
+        "recommendation": "hold",
+        "recommendation_reason": "Lack of material news suggests the stock is likely to trade inline with broader commodity trends; maintaining a hold position balances potential upside from price recoveries against downside risks."
+      },
+      "status": "ok",
+      "processed_at": "2026-05-14T11:16:25Z"
+    }
+  ]
+}
