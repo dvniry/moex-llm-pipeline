@@ -8,7 +8,7 @@
       "https://rosinvest.com/rosinvest_com.rss",
       "https://tass.ru/rss/v2.xml"
     ],
-    "generated_at": "2026-05-14T11:16:25Z",
+    "generated_at": "2026-05-14T11:31:28Z",
     "tickers": [
       "SBER",
       "GAZP",
@@ -46,39 +46,39 @@
         "summaries": [
           {
             "headline": "Спор о взыскании со Сбербанка 1,4 млрд руб. за бренд PayQR добрался до Верховного суда",
-            "summary": "Компания ФИТ обжаловала в Верховном суде РФ отказ взыскать компенсацию со Сбербанка из-за нарушения прав на товарный знак PayQR; спор продолжается с 2016 года.",
+            "summary": "Компания ФИТ обжаловала в Верховном суде РФ отказ взыскать компенсацию со Сбербанка из-за нарушения прав на товарный знак PayQR. Спор тянется с 2016 года, когда ФИТ зарегистрировала права на название платежного сервиса PayQR как товарные знаки.",
             "sentiment": "negative",
             "date": "Wed, 13 May 2026"
           },
           {
             "headline": "«Сбер» нарастил чистую прибыль на 21% за четыре месяца",
-            "summary": "За первые четыре месяца 2026 года чистая прибыль Сбербанка выросла на 21,3% год к году, до 657,8 млрд руб. согласно отчетности по РСБУ.",
+            "summary": "За первые четыре месяца 2026 года чистая прибыль «Сбера» увеличилась на 21,3% год к году, до 657,8 млрд руб. Это следует из отчетности банка по РСБУ.",
             "sentiment": "positive",
             "date": "Wed, 13 May 2026"
           }
         ],
         "overall_sentiment": "neutral",
         "key_themes": [
-          "Legal dispute over PayQR trademark",
-          "Profit growth",
-          "Financial performance",
-          "Regulatory risk"
+          "legal dispute",
+          "brand PayQR",
+          "profit growth",
+          "financial performance"
         ],
         "market_outlook": {
-          "direction": "up",
+          "direction": "sideways",
           "confidence": "medium",
           "expected_change_pct": null,
-          "reasoning": "Strong profit growth provides upside potential, while the ongoing PayQR lawsuit creates uncertainty that may limit gains.",
+          "reasoning": "Рост прибыли поддерживает позитивный взгляд, но ongoing юридический риск по бренду PayQR создает неопределенность, что может ограничить рост цены акции в ближайшей перспективе.",
           "risks": [
-            "Adverse ruling in PayQR trademark case",
-            "Potential financial liability from compensation"
+            "potential liability from PayQR trademark infringement",
+            "legal costs and possible settlement"
           ]
         },
         "recommendation": "hold",
-        "recommendation_reason": "Profit growth supports a positive outlook, but the legal overhang from the PayQR dispute warrants a cautious stance."
+        "recommendation_reason": "Позитивные фундаментальные показатели прибыли уравновешиваются юридическими рисками; рекомендуется держать позицию и следить за развитием спора и дальнейшей отчетностью."
       },
       "status": "ok",
-      "processed_at": "2026-05-14T11:07:47Z"
+      "processed_at": "2026-05-14T11:23:49Z"
     },
     {
       "ticker": "GAZP",
@@ -98,43 +98,41 @@
         "summaries": [
           {
             "headline": "No recent news for GAZP",
-            "summary": "No recent news available for Gazprom as of the date.",
+            "summary": "No recent news available; analysis based on general knowledge of Gazprom's operations and market environment.",
             "sentiment": "neutral",
             "date": "2026-05-14"
           }
         ],
         "overall_sentiment": "neutral",
         "key_themes": [
-          "natural gas production",
-          "European energy markets",
-          "sanctions impact",
-          "dividend policy",
-          "infrastructure investments"
+          "energy sector",
+          "natural gas prices",
+          "geopolitical risks",
+          "dividend yield"
         ],
         "market_outlook": {
           "direction": "sideways",
-          "confidence": "low",
+          "confidence": "medium",
           "expected_change_pct": null,
-          "reasoning": "Gazprom's outlook is constrained by geopolitical tensions, Western sanctions limiting access to technology and financing, and fluctuating European demand for Russian gas. While the company retains significant domestic market share and government support, export volumes face uncertainty, leading to a likely sideways price movement in the near term.",
+          "reasoning": "Gazprom's outlook is influenced by stable domestic demand, export contract renewals, and fluctuating European gas prices. While sanctions and policy shifts pose downside risk, the company's large reserves and state support provide a floor. Overall, price movements are likely limited in the near term.",
           "risks": [
-            "Further sanctions or export restrictions",
-            "Decline in European gas demand due to diversification and renewable energy shift",
-            "Domestic regulatory changes affecting pricing",
-            "Currency volatility impacting ruble-denominated earnings"
+            "Western sanctions affecting financing and technology access",
+            "Volatility in European gas prices due to weather and LNG competition",
+            "Regulatory changes in domestic tariff policy"
           ]
         },
-        "recommendation": "watch",
-        "recommendation_reason": "Absence of recent news and mixed fundamental factors suggest a cautious stance; monitoring for developments in sanctions, export contracts, and domestic policy is advised before taking a position."
+        "recommendation": "hold",
+        "recommendation_reason": "Absence of material news suggests no immediate catalyst; the stock is expected to trade sideways with moderate risk, making a hold appropriate pending clearer developments."
       },
       "status": "ok",
-      "processed_at": "2026-05-14T11:09:29Z"
+      "processed_at": "2026-05-14T11:25:51Z"
     },
     {
       "ticker": "LKOH",
       "fetched_news": [
         {
           "title": "У бывшего НПЗ ЛУКОЙЛа на Сицилии появится новый владелец",
-          "body": "Крупнейший нефтеперерабатывающий завод Италии ISAB может перейти под контроль итальянской Ludoil, сделку еще должны согласовать власти. В 2008-2023 годах НПЗ принадлежал ЛУКОЙЛу",
+          "body": "Крупнейший нефтеперерабатывающий завод Италии ISAB может перейти под контроль итальянской Ludoil, сделку еще должны согласовать власти. В 2008–2023 годах НПЗ принадлежал ЛУКОЙЛу",
           "date": "Thu, 14 May 2026",
           "link": "https://www.rbc.ru/business/14/05/2026/6a0582759a79476bc09aad3c",
           "id": "1"
@@ -154,45 +152,40 @@
         "summaries": [
           {
             "headline": "У бывшего НПЗ ЛУКОЙЛа на Сицилии появится новый владелец",
-            "summary": "Крупнейший нефтеперерабатывающий завод Италии ISAB может перейти под контроль итальянской Ludoil, сделку еще должны согласовать власти. В 2008-2023 годах НПЗ принадлежал ЛУКОЙЛу.",
+            "summary": "Крупнейший нефтеперерабатывающий завод Италии ISAB может перейти под контроль итальянской Ludoil, сделку еще должны согласовать власти. В 2008–2023 годах НПЗ принадлежал ЛУКОЙЛу.",
             "sentiment": "negative",
             "date": "Thu, 14 May 2026"
           },
           {
             "headline": "Лавров заявил о попытке США убрать ЛУКОЙЛ и «Роснефть» из международного бизнеса",
-            "summary": "США целенаправленно пытаются вытеснить российские компании, в первую очередь ЛУКОЙЛ (MOEX: LKOH) и «Роснефть» (MOEX: ROSN), с международных рынков, заявил глава МИД России Сергей Лавров. По его словам, речь идет в том числе о регионах Африки и Балканского полуострова.",
+            "summary": "США целенаправленно пытаются вытеснить российские компании, в первую очередь ЛУКОЙЛ и «Роснефть», с международных рынков, заявил глава МИД России Сергей Лавров. По его словам, речь идет в том числе о регионах Африки и Балканского полуострова.",
             "sentiment": "negative",
             "date": "Wed, 13 May 2026"
           }
         ],
         "overall_sentiment": "negative",
         "key_themes": [
-          {
-            "asset divestment of Sicilian refinery,": ""
-          },
-          {
-            "geopolitical pressure from US sanctions,": ""
-          },
-          {
-            "international market exposure risk": ""
-          }
+          "активы за рубежом",
+          "геополитическое давление",
+          "санкции",
+          "потеря активов"
         ],
         "market_outlook": {
           "direction": "down",
           "confidence": "medium",
-          "expected_change_pct": -1.5,
-          "reasoning": "Loss of a profitable overseas refinery and heightened US sanctions pressure threaten revenue and earnings outlook.",
+          "expected_change_pct": -2.5,
+          "reasoning": "Потеря стратегического зарубежного актива и усилившееся геополитическое давление могут негативно сказаться на доходах и оценке компании.",
           "risks": [
-            "Further asset disposals under sanctions",
-            "Escalation of Western restrictions on Russian oil and gas",
-            "Currency volatility impacting foreign earnings"
+            "дальнейшие санкции",
+            "потеря других зарубежных активов",
+            "ухудшение репутации на международных рынках"
           ]
         },
         "recommendation": "sell",
-        "recommendation_reason": "Negative sentiment driven by asset divestment and geopolitical headwinds suggests downside risk to the stock."
+        "recommendation_reason": "Негативные новости о потере активов и геополитическом давлении указывают на потенциальное снижение стоимости акций в ближайшей перспективе."
       },
       "status": "ok",
-      "processed_at": "2026-05-14T11:11:52Z"
+      "processed_at": "2026-05-14T11:27:52Z"
     },
     {
       "ticker": "YNDX",
@@ -206,28 +199,38 @@
         }
       ],
       "analysis": {
-        "ticker": ":YNDX",
+        "ticker": "YNDX",
         "company_name": "Yandex N.V.",
-        "news_count": 0,
-        "summaries": [],
+        "news_count": 1,
+        "summaries": [
+          {
+            "headline": "No recent news for YNDX",
+            "summary": "No recent news reported; analysis based on general knowledge of the company's operations and market position.",
+            "sentiment": "neutral",
+            "date": "2026-05-14"
+          }
+        ],
         "overall_sentiment": "neutral",
-        "key_themes": [],
+        "key_themes": [
+          "no recent news",
+          "stable operations"
+        ],
         "market_outlook": {
           "direction": "sideways",
-          "confidence": "low",
+          "confidence": "medium",
           "expected_change_pct": null,
-          "reasoning": "Yandex faces ongoing geopolitical pressures, sanctions, and domestic competition, limiting clear growth catalysts; however, its core search and advertising business remains resilient, suggesting limited near-term price movement.",
+          "reasoning": "Absence of news suggests the stock may trade sideways in the near term, with broader market and macroeconomic factors influencing price movements.",
           "risks": [
-            "escalation of sanctions",
-            "currency volatility",
-            "regulatory changes in Russia"
+            "regulatory pressure",
+            "competition",
+            "currency fluctuations"
           ]
         },
-        "recommendation": "watch",
-        "recommendation_reason": "Absence of recent news and mixed fundamentals suggest monitoring for developments before taking a position."
+        "recommendation": "hold",
+        "recommendation_reason": "No material news or developments; fundamentals appear stable; recommend holding until new catalysts emerge."
       },
       "status": "ok",
-      "processed_at": "2026-05-14T11:14:26Z"
+      "processed_at": "2026-05-14T11:29:43Z"
     },
     {
       "ticker": "GMKN",
@@ -242,40 +245,38 @@
       ],
       "analysis": {
         "ticker": "GMKN",
-        "company_name": "MMC Norilsk Nickel PJSC",
+        "company_name": "MMC Norilsk Nickel",
         "news_count": 1,
         "summaries": [
           {
             "headline": "No recent news for GMKN",
-            "summary": "No recent news available for GMKN as of 2026-05-14.",
+            "summary": "No recent news reported for GMKN as of 2026-05-14.",
             "sentiment": "neutral",
             "date": "2026-05-14"
           }
         ],
         "overall_sentiment": "neutral",
         "key_themes": [
-          "nickel and palladium production",
-          "commodity price exposure",
-          "dividend policy",
-          "ESG initiatives"
+          "no recent news",
+          "stable operations",
+          "commodity market exposure"
         ],
         "market_outlook": {
           "direction": "sideways",
           "confidence": "medium",
           "expected_change_pct": null,
-          "reasoning": "In the absence of specific news, the outlook is driven by stable commodity price trends and the company's steady production profile. No strong catalysts are evident to push the stock significantly up or down in the near term.",
+          "reasoning": "Absence of specific news suggests stable operations; nickel and palladium prices remain range‑bound with moderate demand from automotive and industrial sectors.",
           "risks": [
-            "volatility in nickel and palladium prices",
+            "commodity price volatility",
             "geopolitical sanctions affecting Russian exporters",
-            "environmental regulatory pressures",
             "currency fluctuations"
           ]
         },
         "recommendation": "hold",
-        "recommendation_reason": "Lack of material news suggests the stock is likely to trade inline with broader commodity trends; maintaining a hold position balances potential upside from price recoveries against downside risks."
+        "recommendation_reason": "Neutral sentiment and lack of material news suggest maintaining current exposure rather than initiating new positions."
       },
       "status": "ok",
-      "processed_at": "2026-05-14T11:16:25Z"
+      "processed_at": "2026-05-14T11:31:28Z"
     }
   ]
 }
